@@ -1,0 +1,8 @@
+{
+  "/admin/page": "app/admin/page.js",
+  "/m/[login_id]/page": "app/m/[login_id]/page.js",
+  "/orders/page": "app/orders/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/qr/page": "app/qr/page.js",
+  "/order/page": "app/order/page.js"
+}
